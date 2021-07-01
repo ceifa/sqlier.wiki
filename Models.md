@@ -1,5 +1,5 @@
 ## Usage
-To create a model, create it with (sqlier.Model)[https://github.com/ceifa/sqlier/wiki/Library-Reference#sqliermodel] 
+To create a model, create it with [sqlier.Model](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqliermodel)
 
 All methods passed to the Model will be available on child (ModelInstances)[[https://github.com/ceifa/sqlier/wiki/Model-Instances]
 
