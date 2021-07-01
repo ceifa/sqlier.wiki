@@ -9,7 +9,7 @@
 
 **I highly recommend you use SQLite as an example**
 
-1. Create a file in `sqlier/drivers/`, this files name will be the name of your driver (aka `sqlier/drivers/mysqloo`)
+1. Create a file in `sqlier/drivers/`, this files name will be the name of your driver (aka `sqlier/drivers/mysqloo.lua`)
 2. From that file return a table with the following methods
     - `initialize(table options)`: Called when driver is included
     - `validateSchema(table schema)`: Called when the schema needs to be validated
