@@ -1,5 +1,5 @@
-# File-Based Database Connections
-If you would like, you can (instead of [sqlier.Initialize](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqlierinitialize)), create a `.json` file in `sqlier/database/` with your information
+## Usage
+If you would prefer, you can (instead of [sqlier.Initialize](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqlierinitialize)), create a `.json` file in `sqlier/database/` with your information
 
 ## File Connection Information
 - File name (excluding the `.json`) is the database name, aka the first argument passed to [sqlier.Initialize](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqlierinitialize)
