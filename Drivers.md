@@ -1,4 +1,3 @@
-# Drivers
 ## Default Drivers
 - `mysqloo`: Requires the [MySQLOO](https://github.com/FredyH/MySQLOO) Module, Also requires `conninfo`
 - `sqlite`: No requirements, uses builtin SQL
