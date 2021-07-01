@@ -90,3 +90,34 @@ Is the metatable of all [Models](https://github.com/ceifa/sqlier/wiki/Models)
 
 ### sqlier.InstanceBase
 Is the metatable of all [ModelInstances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
+
+
+# Types
+All the following are stored in the table `sqlier.Type`
+
+### String
+Special Parameters: 
+- `MaxLength`: Defines the max length of the string (`VARCHAR(MaxLength)`)
+
+### Integer
+Special Parameters:
+- `AutoIncrement`: Tells SQL to automatically increment this based on the current amount (`AUTOINCREMENT` or `AUTO_INCREMENT`)
+
+### Float
+No Special Parameters
+
+### SteamId64
+(Identical to `String` except a max of 17 chars)
+No Special Parameters
+
+### Bool
+No Special Parameters
+
+### Date
+No Special Parameters
+
+### DateTime 
+No Special Parameters
+
+### Timestamp
+No Special Parameters
