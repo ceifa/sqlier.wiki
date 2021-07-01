@@ -1,1 +1,1 @@
-[Index](https://github.com/ceifa/sqlier/wiki) - [Fork and Pull](https://github.com/ceifa/sqlier/fork)
+[Index](https://github.com/ceifa/sqlier/wiki) - [Fork](https://github.com/ceifa/sqlier/fork)
