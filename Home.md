@@ -7,6 +7,6 @@
 - [Models](https://github.com/ceifa/sqlier/wiki/Models)
 
 # Credits
-[ceifa](https://github.com/ceifa) - Main Developer
-[Melon](https://github.com/garryspins) - Documentation Writer
-[Nodge](https://github.com/nodgear) - Readme Improvements
+- [ceifa](https://github.com/ceifa) - Main Developer
+- [Melon](https://github.com/garryspins) - Documentation Writer
+- [Nodge](https://github.com/nodgear) - Readme Improvements
