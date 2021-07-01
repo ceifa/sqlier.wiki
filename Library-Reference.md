@@ -9,7 +9,7 @@
     - `string` `user`: User Name
     - `string` `password`: User Password
 
-#### **Example**
+#### **Examples**
 For Builtin SQLite
 ```lua
 sqlier.Initialize("db_example", "sqlite")
@@ -24,4 +24,56 @@ sqlier.Initialize("db_example", "mysqloo", {
     user = "username",
     pass = "pass"
 })
+```
+
+### sqlier.Model
+returns: [Model](https://github.com/ceifa/sqlier/wiki/Models)
+
+1. `table` `modelstruct`: Table that contains all the model information
+    - `string` `Table`: Table to store the Model information in
+    - `table` `Columns`: Contains the columns of the Model, Contains the following
+        - `string` `Database`: Database identifier for the model to be created in
+        - `string` `Table`: Table to contain the model info in
+        - `table` `Columns`: Table of the models Columns (Column contains `Type` and parameters special to the type)
+        - `string` `Identity`: Keyname of the Primary key for the model
+
+### **Examples**
+Example Model
+```lua
+local User = sqlier.Model({
+    Table = "user",
+    Columns = {
+        Id = {
+            Type = sqlier.Type.Integer,
+            AutoIncrement = true
+        },
+        Name = {
+            Type = sqlier.Type.String
+        },
+        Rank = {
+            Type = sqlier.Type.String,
+            MaxLength = 15
+        },
+        SteamId64 = {
+            Type = sqlier.Type.SteamId64
+        },
+        CreateTimestamp = {
+            Type = sqlier.Type.Timestamp
+        }
+    },
+    Identity = "Id"
+})
+```
+
+Usage of the previous model
+```lua
+local new_user = User({
+    Name = ply:Nick(),
+    SteamId = ply:SteamId64(),
+    Rank = "user"
+})
+new_user:save()
+
+new_user.Rank = "donator"
+new_user:save()
 ```
