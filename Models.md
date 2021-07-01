@@ -1,7 +1,7 @@
 ## Usage
 To create a model, create it with [sqlier.Model](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqliermodel)
 
-All methods passed to the Model will be available on child (ModelInstances)[[https://github.com/ceifa/sqlier/wiki/Model-Instances]
+All methods passed to the Model will be available on child [ModelInstances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
 
 ## Methods
 - `Model(table baseinfo)`: Returns a new (ModelInstance Object)[https://github.com/ceifa/sqlier/wiki/Model-Instances]
