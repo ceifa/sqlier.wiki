@@ -4,7 +4,7 @@ To create a model, create it with [sqlier.Model](https://github.com/ceifa/sqlier
 All methods passed to the Model will be available on child [ModelInstances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
 
 ## Methods
-- `Model(table baseinfo)`: Returns a new (ModelInstance Object)[https://github.com/ceifa/sqlier/wiki/Model-Instances]
+- `Model(table baseinfo)`: Returns a new [ModelInstance Object](https://github.com/ceifa/sqlier/wiki/Model-Instances)
 - `Model:get(string identity, function callback(table data))`: Gets one by identity
 - `Model:find(table filter, function callback(table data))`: Gets one by passed filters (aka `{Name = "ceifa"}`)
 - `Model:filter(table filter, function callback(table data))`: Same as `find`, but gets many
