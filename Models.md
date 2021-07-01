@@ -11,7 +11,7 @@ All methods passed to the Model will be available on child [ModelInstances](http
 
 
 ### Passthrough functions
-These functions just call the driver method with themselves, see (Drivers)[https://github.com/ceifa/sqlier/wiki/Drivers]
+These functions just call the driver method with themselves, see [Drivers](https://github.com/ceifa/sqlier/wiki/Drivers)
 These should generally not be overwritten
 
 - `Model:update(object, callback)`
