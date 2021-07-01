@@ -77,3 +77,16 @@ new_user:save()
 new_user.Rank = "donator"
 new_user:save()
 ```
+
+# Tables
+### sqlier.Database
+List of all databases, created with [sqlier.Initialize](https://github.com/ceifa/sqlier/wiki/Library-Reference#sqlierinitialize)
+
+### sqlier.Logger 
+Contains one method, `log(string prefix, string log, number severity)`, which prints out the information passed to it.
+
+### sqlier.ModelBase
+Is the metatable of all [Models](https://github.com/ceifa/sqlier/wiki/Models)
+
+### sqlier.InstanceBase
+Is the metatable of all [ModelInstances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
