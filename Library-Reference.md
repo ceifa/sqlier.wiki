@@ -32,7 +32,6 @@ returns: [Model](https://github.com/ceifa/sqlier/wiki/Models)
 1. `table` `modelstruct`: Table that contains all the model information
     - `string` `Table`: Table to store the Model information in
     - `string` `optional` `Database`: Database identifier for the model to be created in
-   
     - `string` `Identity`: Keyname of the Primary key for the model
     - `table` `Columns`: Contains the columns of the Model, each column entry contains these methods:
         - `type` `Type`: Type of the column
