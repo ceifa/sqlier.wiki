@@ -1,10 +1,10 @@
 # Sqlier Wiki Index
-- [Async/Promise Support](https://github.com/ceifa/sqlier/wiki/Async-Promise-Support)
-- [Drivers](https://github.com/ceifa/sqlier/wiki/Drivers)
-- [File Based Database Connections](https://github.com/ceifa/sqlier/wiki/File-Based-Database-Connections)
 - [Library Reference](https://github.com/ceifa/sqlier/wiki/Library-Reference)
-- [Model Instances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
+- [Drivers](https://github.com/ceifa/sqlier/wiki/Drivers)
 - [Models](https://github.com/ceifa/sqlier/wiki/Models)
+- [Model Instances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
+- [File Based Database Connections](https://github.com/ceifa/sqlier/wiki/File-Based-Database-Connections)
+- [Async/Promise Support](https://github.com/ceifa/sqlier/wiki/Async-Promise-Support)
 - [Logs](https://github.com/ceifa/sqlier/wiki/Logs)
 
 # Credits
