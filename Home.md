@@ -5,6 +5,7 @@
 - [Library Reference](https://github.com/ceifa/sqlier/wiki/Library-Reference)
 - [Model Instances](https://github.com/ceifa/sqlier/wiki/Model-Instances)
 - [Models](https://github.com/ceifa/sqlier/wiki/Models)
+- [Logs](https://github.com/ceifa/sqlier/wiki/Logs)
 
 # Credits
 - [ceifa](https://github.com/ceifa) - Main Developer
