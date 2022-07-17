@@ -35,6 +35,7 @@ returns: [Model](https://github.com/ceifa/sqlier/wiki/Models)
     - `string` `Identity`: Keyname of the Primary key for the model
     - `table` `Columns`: Contains the columns of the Model, each column entry contains these methods:
         - `type` `Type`: Type of the column
+        - `any` `Default`: Default value
         - `any` `OptionalArgs`: These are optional, type specific arguments
 
 ### **Examples**
